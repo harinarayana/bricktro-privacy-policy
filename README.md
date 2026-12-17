@@ -1,2 +1,2 @@
-# LegacyTetris-privacy
-Privacy policy repository for LegacyTetris-privacy
+# bricktro-privacy-policy
+Privacy policy repository for bricktro-privacy-policy
